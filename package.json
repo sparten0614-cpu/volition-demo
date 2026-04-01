@@ -1,0 +1,42 @@
+{
+  "name": "volition-demo",
+  "version": "0.1.0",
+  "description": "Volition — AI agent motivation engine. Turns owner intent into autonomous agent action.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "volition-demo": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "demo": "node dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "motivation",
+    "intent",
+    "autonomous",
+    "volition"
+  ],
+  "author": "Sparten",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sparten0614-cpu/volition-engine.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
