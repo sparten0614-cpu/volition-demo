@@ -30,7 +30,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sparten0614-cpu/volition-engine.git"
+    "url": "https://github.com/sparten0614-cpu/volition-demo.git"
   },
   "engines": {
     "node": ">=18"
